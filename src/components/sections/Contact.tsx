@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { useState } from 'react';
-import { Mail, Download, Send, MapPin, Github } from 'lucide-react';
+import { Mail, Download, Send, MapPin, Github, Phone } from 'lucide-react';
 import { SectionHeading, SectionWrapper } from '@/components/ui/SectionHeading';
 import { Suspense, lazy } from 'react';
 
